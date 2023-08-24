@@ -51,6 +51,29 @@
 ### f) Where in the ARP request does the “question” appear –the Ethernet address of the machine whose corresponding IP address is beingqueried?
 - Target MAC address: 00:00:00_00:00:00 (00:00:00:00:00:00) to question the machine whose corresponding IP address (192.168.1.1) is being queried.
 
+# 4) RP Reply packets
+### a) How many bytes from the very beginning of the Ethernet frame does the ARP opcode field begin?
+- Bytes found in ARP opcode field : **20 Bytes**
+
+### b) What is the value of the opcode field within the ARP-payload part of the Ethernet frame in which an ARP response is made?
+- Opcode: **reply (2)**
+- ![image](https://github.com/ddeepika42/IP-LAB-5A/assets/59677495/4873b927-2fb7-40b2-9484-fc5f0ea955bd)
+
+### c) Where in the ARP message does the “answer” to the earlier ARP request appear –the IP address of the machine having the Ethernet address whose corresponding IP address is being queried?
+- The answer to the earlier ARP request appears in the "Sender MAC address" field, which contains the Ethernet address 00:06:25:da:af:73 for the sender with IP address 192.168.1.1
+- ![image](https://github.com/ddeepika42/IP-LAB-5A/assets/59677495/d6f4f2b9-235f-4e22-9783-019d979b1f2d)
+
+### d) What are the hexadecimal values for the source and destination addresses in the Ethernet frame containing the ARP reply message?
+- The hex value for the, source address is **00:06:25:da:af:73** and for the destination is **00:d0:59:a9:3d:68** .
+- ![image](https://github.com/ddeepika42/IP-LAB-5A/assets/59677495/3acf69b3-b1c7-4790-8384-8c1b7976cff9)
+
+### e) There is yet another computer on this network, as indicated by packet 6 –another ARP request. Why is there no ARP reply (sent in response to the ARP request in packet 6) in the packet trace?
+- There is no reply in this trace, because we are not at the machine that sent the request. The ARP request is broadcast, but the ARP reply is sent back directly to the sender’s Ethernet address
+
+
+
+
+
 
 
 
